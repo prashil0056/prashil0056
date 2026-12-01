@@ -19,7 +19,7 @@ I'm Prashil, a CSE student based in Bengaluru, interested in building software, 
 
 I enjoy taking ideas from scratch and turning them into working projects — whether that's space weather monitoring, AI security experiments, developer tools, or automation.
 
-Currently exploring:
+**Currently exploring:**
 - AI agents and agent security
 - Go and systems programming
 - Open-source development and CNCF projects
@@ -126,6 +126,50 @@ A lightweight utility that packages Windows batch scripts into standalone execut
 Interested in contributing to open-source projects, learning from maintainers, and working with developer communities.
 
 Currently exploring the CNCF ecosystem and looking for opportunities to contribute code, documentation, testing, and tooling.
+
+---
+
+## 🔀 Pull Requests & Contributions
+
+I enjoy learning by contributing to real-world projects, collaborating with maintainers, and improving developer tools.
+
+<div align="center">
+
+[![All PRs](https://img.shields.io/badge/All%20Pull%20Requests-8957E5?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aprashil0056)
+
+[![Open PRs](https://img.shields.io/badge/Open%20PRs-238636?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aprashil0056)
+
+[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-1F883D?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aprashil0056)
+
+[![Closed PRs](https://img.shields.io/badge/Closed%20PRs-6E7781?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Aclosed+author%3Aprashil0056)
+
+</div>
+
+---
+
+## 📈 GitHub Progress Tracker
+
+<div align="center">
+
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prashil0056&theme=github-compact&hide_border=true&area=true" width="100%" />
+
+### GitHub Statistics
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=prashil0056&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashil0056&layout=compact&theme=transparent&hide_border=true" />
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=prashil0056&theme=transparent&hide_border=true" width="100%" />
+
+### Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=prashil0056&color=DC143C&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
